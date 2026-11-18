@@ -13,6 +13,10 @@
 Xiaodan Li, Yunci Guo, Zhen Liu, Dandan Sun, Yidi Liu, Wencan Wang. "A study on multi-objective optimization for the location selection of smart underground parking facilities in high-density urban areas of megacities: A case study of Jing’an district, Shanghai". *PLOS One* 20(6): e0326455, 2025.
 DOI: [10.1371/journal.pone.0326455](https://doi.org/10.1371/journal.pone.0326455) · Europe PMC: [PMC12180650](https://europepmc.org/article/PMC/PMC12180650)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 IGD (inverted generational distance) values of an improved NSGA-II algorithm, in two supplementary spreadsheets (open access, PMC Open Access bucket):
@@ -200,7 +204,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "The author(s) received no specific funding for this work."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
